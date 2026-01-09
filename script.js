@@ -15,3 +15,13 @@ for(let i = 0; i < DIM_HEIGHT; i++){
 
     container.appendChild(rowDiv);
 }
+
+const squareDivList = document.querySelectorAll(".square");
+
+if(squareDivList.length){
+    squareDivList.forEach((squareDiv) => {
+        squareDiv.addEventListener("mouseenter", (e) => {
+            squareDiv.setAttribute("style", "background-color: aquamarine;");
+        })
+    })
+}
