@@ -9,9 +9,24 @@
     display: flex;
 }
 
+#grid-dimensions-button{
+    background-color: #978C68;
+    color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 body{
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
+    background-color: #687397;
 }
